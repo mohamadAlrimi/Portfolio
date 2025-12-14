@@ -1,0 +1,21 @@
+[
+  {
+    "title": "Personal Blog Website",
+    "year": "2024",
+    "description": "A minimal blog UI built with semantic HTML, modern CSS, and vanilla JavaScript.",
+    "technologies": ["HTML5", "CSS3", "JavaScript"]
+  },
+  {
+    "title": "Task Manager SPA",
+    "year": "2023",
+    "description": "A single page task manager featuring dynamic rendering and localStorage support.",
+    "technologies": ["SPA", "LocalStorage", "Responsive Design"]
+  },
+  {
+    "title": "Portfolio Landing Page",
+    "year": "2022",
+    "description": "A responsive landing page template for developers with clean cards and layout.",
+    "technologies": ["Flexbox", "Grid", "Media Queries"]
+  }
+]
+
